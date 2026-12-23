@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.vscode/
+.venv/
+Borden_AT2_explicit_adaptive/
+borden_model_mesh.xdmf
+borden_model_facets.xdmf
+borden_model_mesh.h5
+borden_model_facets.h5
