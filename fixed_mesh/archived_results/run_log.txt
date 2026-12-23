@@ -1,0 +1,47 @@
+
+Borden AT2 explicit model
+lambda = 8888888888.88889
+mu = 13333333333.333334
+ell = 0.0005
+adaptive target h = 0.00025
+stability method = generalized_eigenvalue
+omega_max = 63800841.130612366
+critical time step = 3.134754910057726e-08
+safe time-step limit = 2.5078039280461808e-08
+selected initial time step = 2.5078039280461808e-08
+current h_min = 0.00023684489357961563
+step=   100, time=   2.5078 us, dt=2.508e-08 s, tip_x=5.034660e-02 m, vtip=0.000 m/s, Ee=2.694557e-02 J/m, Ed_inc=3.054007e-04 J/m
+step=   200, time=   5.0156 us, dt=2.508e-08 s, tip_x=5.034666e-02 m, vtip=0.369 m/s, Ee=5.375584e-02 J/m, Ed_inc=6.069737e-04 J/m
+step=   300, time=   7.5234 us, dt=2.508e-08 s, tip_x=5.036884e-02 m, vtip=9.397 m/s, Ee=8.037727e-02 J/m, Ed_inc=2.214042e-03 J/m
+step=   400, time=  10.0312 us, dt=2.508e-08 s, tip_x=5.041853e-02 m, vtip=32.809 m/s, Ee=1.115833e-01 J/m, Ed_inc=3.829048e-03 J/m
+step=   500, time=  12.5390 us, dt=2.508e-08 s, tip_x=5.063926e-02 m, vtip=195.747 m/s, Ee=1.184255e-01 J/m, Ed_inc=5.606841e-03 J/m
+step=   600, time=  15.0468 us, dt=2.508e-08 s, tip_x=5.155253e-02 m, vtip=498.368 m/s, Ee=1.050044e-01 J/m, Ed_inc=1.003484e-02 J/m
+step=   700, time=  17.5546 us, dt=2.508e-08 s, tip_x=5.298640e-02 m, vtip=595.932 m/s, Ee=8.490019e-02 J/m, Ed_inc=1.673587e-02 J/m
+step=   800, time=  20.0624 us, dt=2.508e-08 s, tip_x=5.431485e-02 m, vtip=539.551 m/s, Ee=6.620400e-02 J/m, Ed_inc=2.281457e-02 J/m
+step=   900, time=  22.5702 us, dt=2.508e-08 s, tip_x=5.556573e-02 m, vtip=534.502 m/s, Ee=7.659283e-02 J/m, Ed_inc=2.852055e-02 J/m
+step=  1000, time=  25.0780 us, dt=2.508e-08 s, tip_x=5.702113e-02 m, vtip=622.641 m/s, Ee=1.038177e-01 J/m, Ed_inc=3.543729e-02 J/m
+step=  1100, time=  27.5858 us, dt=2.508e-08 s, tip_x=5.894458e-02 m, vtip=1064.809 m/s, Ee=1.267743e-01 J/m, Ed_inc=4.539940e-02 J/m
+step=  1200, time=  30.0936 us, dt=2.508e-08 s, tip_x=6.140746e-02 m, vtip=871.267 m/s, Ee=1.383635e-01 J/m, Ed_inc=5.874255e-02 J/m
+step=  1300, time=  32.6015 us, dt=2.508e-08 s, tip_x=6.364460e-02 m, vtip=1003.778 m/s, Ee=1.505980e-01 J/m, Ed_inc=7.392027e-02 J/m
+step=  1400, time=  35.1093 us, dt=2.508e-08 s, tip_x=6.611445e-02 m, vtip=956.630 m/s, Ee=1.429242e-01 J/m, Ed_inc=8.990274e-02 J/m
+step=  1500, time=  37.6171 us, dt=2.508e-08 s, tip_x=6.805686e-02 m, vtip=611.370 m/s, Ee=1.328806e-01 J/m, Ed_inc=1.052688e-01 J/m
+step=  1600, time=  40.1249 us, dt=2.508e-08 s, tip_x=6.951088e-02 m, vtip=728.365 m/s, Ee=1.139088e-01 J/m, Ed_inc=1.181394e-01 J/m
+step=  1700, time=  42.6327 us, dt=2.508e-08 s, tip_x=7.118645e-02 m, vtip=540.046 m/s, Ee=1.055877e-01 J/m, Ed_inc=1.331368e-01 J/m
+step=  1800, time=  45.1405 us, dt=2.508e-08 s, tip_x=7.285730e-02 m, vtip=784.468 m/s, Ee=1.231585e-01 J/m, Ed_inc=1.500365e-01 J/m
+step=  1900, time=  47.6483 us, dt=2.508e-08 s, tip_x=7.471488e-02 m, vtip=874.661 m/s, Ee=1.320943e-01 J/m, Ed_inc=1.705809e-01 J/m
+step=  2000, time=  50.1561 us, dt=2.508e-08 s, tip_x=7.671759e-02 m, vtip=903.934 m/s, Ee=1.195109e-01 J/m, Ed_inc=1.950727e-01 J/m
+step=  2100, time=  52.6639 us, dt=2.508e-08 s, tip_x=7.890056e-02 m, vtip=869.788 m/s, Ee=1.128253e-01 J/m, Ed_inc=2.222826e-01 J/m
+step=  2200, time=  55.1717 us, dt=2.508e-08 s, tip_x=8.127233e-02 m, vtip=966.615 m/s, Ee=1.173865e-01 J/m, Ed_inc=2.510458e-01 J/m
+step=  2300, time=  57.6795 us, dt=2.508e-08 s, tip_x=8.356676e-02 m, vtip=826.203 m/s, Ee=1.202549e-01 J/m, Ed_inc=2.797807e-01 J/m
+step=  2400, time=  60.1873 us, dt=2.508e-08 s, tip_x=8.577870e-02 m, vtip=802.647 m/s, Ee=1.090693e-01 J/m, Ed_inc=3.085542e-01 J/m
+step=  2500, time=  62.6951 us, dt=2.508e-08 s, tip_x=8.781076e-02 m, vtip=790.463 m/s, Ee=8.583772e-02 J/m, Ed_inc=3.368586e-01 J/m
+step=  2600, time=  65.2029 us, dt=2.508e-08 s, tip_x=8.967827e-02 m, vtip=657.446 m/s, Ee=8.651740e-02 J/m, Ed_inc=3.608163e-01 J/m
+step=  2700, time=  67.7107 us, dt=2.508e-08 s, tip_x=9.127732e-02 m, vtip=562.194 m/s, Ee=9.345970e-02 J/m, Ed_inc=3.816222e-01 J/m
+step=  2800, time=  70.2185 us, dt=2.508e-08 s, tip_x=9.273548e-02 m, vtip=425.460 m/s, Ee=9.683695e-02 J/m, Ed_inc=4.005077e-01 J/m
+step=  2900, time=  72.7263 us, dt=2.508e-08 s, tip_x=9.415831e-02 m, vtip=690.785 m/s, Ee=8.322367e-02 J/m, Ed_inc=4.197021e-01 J/m
+step=  3000, time=  75.2341 us, dt=2.508e-08 s, tip_x=9.608759e-02 m, vtip=807.887 m/s, Ee=8.246201e-02 J/m, Ed_inc=4.434386e-01 J/m
+step=  3100, time=  77.7419 us, dt=2.508e-08 s, tip_x=9.794309e-02 m, vtip=628.337 m/s, Ee=8.862029e-02 J/m, Ed_inc=4.699774e-01 J/m
+Simulation finished.
+Results directory: Borden_AT2_explicit_adaptive
+Main scalar history: global_results.csv
+Damage evolution: damage_snapshots_csv/*.csv
